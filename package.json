@@ -1,0 +1,51 @@
+{
+  "name": "baks-v2",
+  "version": "2.0.0",
+  "description": "BAKS v2 - Advanced hybrid compression system (lossless+perceptual) optimized for extreme compression ratios",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "baks": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/cli/index.ts",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "benchmark": "tsx src/benchmark/index.ts",
+    "web": "tsx src/web-ui/server.ts"
+  },
+  "keywords": [
+    "compression",
+    "lossless",
+    "perceptual",
+    "hybrid",
+    "game-assets"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.33.2",
+    "fluent-ffmpeg": "^2.1.2",
+    "archiver": "^7.0.1",
+    "extract-zip": "^2.0.1",
+    "crypto": "^1.0.1",
+    "mime-types": "^2.1.35"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "@types/express": "^4.17.21",
+    "@types/multer": "^1.4.11",
+    "@types/archiver": "^6.0.2",
+    "@types/mime-types": "^2.1.4",
+    "@types/fluent-ffmpeg": "^2.1.24",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.1",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "@types/jest": "^29.5.11"
+  }
+}
+
